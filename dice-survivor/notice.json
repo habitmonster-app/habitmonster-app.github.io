@@ -2,7 +2,7 @@
   "_help": "latest/min/minBuild = 옛 앱(1.0·1.1.0)용 숫자. 1.1.1부터 앱은 latest_android/latest_ios(min_·minBuild_도 같음)가 있으면 그걸 씀. 빌드 번호: 안드로이드 1.1.0=189·1.1.1=190, 아이폰 1.0=160·1.1.0=167·1.1.1=168",
   "latest": 167,
   "latest_ios": 167,
-  "latest_android": 189,
+  "latest_android": 190,
   "min": 0,
   "msg": "1.1.0 업데이트가 나왔어요!\n오늘의 도전, 보스 16마리 고유 기술, 새 맵 2개, 출석 도장과 주간 임무가 생겼어요.",
   "msg_en": "Version 1.1.0 is out!\nDaily Challenge, unique skills for all 16 bosses, 2 new maps, daily stamps and weekly missions.",
