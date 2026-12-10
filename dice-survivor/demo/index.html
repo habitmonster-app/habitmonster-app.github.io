@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dice Survivor: Infinite Evolution · Web Demo</title>
+<meta name="robots" content="noindex">
+<style>
+html,body{margin:0;height:100%;background:#0b0d14;color:#eef1ff;font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow:hidden}
+#bg{position:fixed;inset:-20px;background:url(cover.jpg) center/cover;filter:blur(3px) brightness(.55)}
+#w{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;box-sizing:border-box;gap:10px}
+img{width:min(30vmin,120px);height:auto;border-radius:22%;box-shadow:0 6px 24px #000c}
+h1{margin:6px 0 0;font-size:clamp(20px,6vmin,30px);color:#ffd36a;text-shadow:0 2px 8px #000}
+.s{margin:0;font-size:clamp(12px,3.6vmin,15px);opacity:.9;max-width:420px;line-height:1.5;text-shadow:0 1px 4px #000}
+#go{margin-top:8px;padding:14px 34px;font:900 clamp(18px,5.5vmin,24px) system-ui,sans-serif;color:#1a1408;background:linear-gradient(#ffe08a,#ffb932);border:0;border-radius:16px;box-shadow:0 6px 0 #b9761a,0 10px 24px #000a;cursor:pointer}
+#go:active{transform:translateY(3px);box-shadow:0 3px 0 #b9761a}
+.n{font-size:12px;opacity:.75;text-shadow:0 1px 3px #000}
+a{color:#ffd36a}
+#ld{display:none;font-weight:700}
+</style></head>
+<body><div id="bg"></div>
+<div id="w">
+  <img src="icon.png" alt="">
+  <h1 id="t">다이스 서바이버: 무한진화</h1>
+  <p class="s" id="d"></p>
+  <button id="go" type="button"></button>
+  <div id="ld" class="n"></div>
+  <p class="n" id="k"></p>
+  <p class="n"><a id="big" target="_blank" rel="noopener"></a></p>
+</div>
+<script>
+(function(){
+var F={ko:'ko.html',en:'en.html',ja:'ja.html',zh:'zh-TW.html',es:'es.html',pt:'pt.html',de:'de.html',fr:'fr.html',it:'it.html',id:'id.html',th:'th.html',vi:'vi.html',tr:'tr.html'};
+var s=null;try{s=localStorage.getItem('infEvoPixel.lang');}catch(e){}if(!F[s])s=null;
+var n=String(navigator.language||'en').toLowerCase(),p=n.split(/[-_]/)[0];if(p==='in')p='id';
+var L=s||(p==='zh'?(/hant|tw|hk|mo/.test(n)?'zh':'en'):(F[p]&&p!=='zh'?p:'en'));
+var X={
+ko:['다이스 서바이버: 무한진화','주사위로 무기를 키워 몰려오는 몬스터를 쓸어버리는 뱀서류 게임. 웹에서 3분 동안 무료로 체험해 보세요!','▶ 체험판 시작','불러오는 중… (약 8MB)','PC: 방향키·WASD로 이동 · 폰: 화면을 끌어서 이동','큰 화면으로 열기 ↗'],
+en:['Dice Survivor: Infinite Evolution','A survivor roguelike where dice power up your weapons against endless monster hordes. Try it free in your browser for 3 minutes!','▶ Play Demo','Loading… (about 8 MB)','PC: arrow keys / WASD · Phone: drag the screen','Open in a bigger window ↗'],
+ja:['ダイスサバイバー：無限進化','サイコロで武器を育て、押し寄せるモンスターをなぎ払うサバイバー系ゲーム。ブラウザで3分間無料体験！','▶ 体験版スタート','読み込み中…（約8MB）','PC：矢印キー・WASDで移動 ・ スマホ：画面をドラッグ','大きな画面で開く ↗'],
+zh:['骰子倖存者：無限進化','用骰子強化武器，橫掃成群怪物的倖存者類遊戲。在瀏覽器免費試玩 3 分鐘！','▶ 開始試玩','載入中…（約 8MB）','電腦：方向鍵・WASD 移動 ・ 手機：拖曳畫面','用大視窗開啟 ↗'],
+es:['Dice Survivor: Infinite Evolution','Un roguelike de supervivencia donde los dados mejoran tus armas contra hordas de monstruos. ¡Pruébalo gratis 3 minutos en el navegador!','▶ Jugar demo','Cargando… (unos 8 MB)','PC: flechas / WASD · Móvil: arrastra la pantalla','Abrir en ventana grande ↗'],
+pt:['Dice Survivor: Infinite Evolution','Um roguelike de sobrevivência em que dados fortalecem suas armas contra hordas de monstros. Experimente grátis por 3 minutos no navegador!','▶ Jogar demo','Carregando… (cerca de 8 MB)','PC: setas / WASD · Celular: arraste a tela','Abrir em janela maior ↗'],
+de:['Dice Survivor: Infinite Evolution','Ein Survivor-Roguelike, in dem Würfel deine Waffen gegen endlose Monsterhorden stärken. 3 Minuten kostenlos im Browser testen!','▶ Demo spielen','Lädt… (ca. 8 MB)','PC: Pfeiltasten / WASD · Handy: Bildschirm ziehen','In großem Fenster öffnen ↗'],
+fr:['Dice Survivor: Infinite Evolution','Un roguelike de survie où les dés renforcent vos armes face à des hordes de monstres. Essayez-le gratuitement 3 minutes dans le navigateur !','▶ Jouer à la démo','Chargement… (environ 8 Mo)','PC : flèches / WASD · Mobile : faites glisser l\'écran','Ouvrir en grand ↗'],
+it:['Dice Survivor: Infinite Evolution','Un roguelike survival in cui i dadi potenziano le tue armi contro orde di mostri. Provalo gratis per 3 minuti nel browser!','▶ Gioca la demo','Caricamento… (circa 8 MB)','PC: frecce / WASD · Telefono: trascina lo schermo','Apri in una finestra grande ↗'],
+id:['Dice Survivor: Infinite Evolution','Game roguelike survivor: dadu memperkuat senjatamu melawan gerombolan monster. Coba gratis 3 menit di browser!','▶ Main Demo','Memuat… (sekitar 8 MB)','PC: tombol panah / WASD · HP: geser layar','Buka di jendela besar ↗'],
+th:['Dice Survivor: Infinite Evolution','เกมเอาชีวิตรอดแนวโร้กไลก์ ใช้ลูกเต๋าอัปเกรดอาวุธ กวาดฝูงมอนสเตอร์ ลองเล่นฟรี 3 นาทีบนเบราว์เซอร์!','▶ เล่นเดโม','กำลังโหลด… (ประมาณ 8 MB)','PC: ปุ่มลูกศร / WASD · มือถือ: ลากหน้าจอ','เปิดในหน้าต่างใหญ่ ↗'],
+vi:['Dice Survivor: Infinite Evolution','Game roguelike sinh tồn dùng xúc xắc nâng cấp vũ khí, quét sạch bầy quái vật. Chơi thử miễn phí 3 phút trên trình duyệt!','▶ Chơi thử','Đang tải… (khoảng 8 MB)','PC: phím mũi tên / WASD · Điện thoại: kéo màn hình','Mở cửa sổ lớn ↗'],
+tr:['Dice Survivor: Infinite Evolution','Zarların silahlarını güçlendirdiği, canavar sürülerine karşı bir survivor roguelike. Tarayıcıda 3 dakika ücretsiz dene!','▶ Demoyu Oyna','Yükleniyor… (yaklaşık 8 MB)','PC: ok tuşları / WASD · Telefon: ekranı sürükle','Büyük pencerede aç ↗']};
+var T=X[L]||X.en;document.documentElement.lang=L==='zh'?'zh-Hant':L;
+var $=function(i){return document.getElementById(i);};
+$('t').textContent=T[0];$('d').textContent=T[1];$('go').textContent=T[2];$('ld').textContent=T[3];$('k').textContent=T[4];
+var inFrame=false;try{inFrame=window.self!==window.top;}catch(e){inFrame=true;}
+var big=$('big');if(inFrame){big.href=location.href.split('#')[0];big.textContent=T[5];}else big.parentNode.remove();
+$('go').onclick=function(){this.style.display='none';$('ld').style.display='block';location.href=F[L];};
+})();
+</script>
+</body></html>
