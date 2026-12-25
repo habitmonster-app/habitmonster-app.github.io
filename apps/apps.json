@@ -1,0 +1,202 @@
+{
+ "version": 1,
+ "updated": "2026-12-25",
+ "studio": {
+  "ko": "별뭉치 스튜디오",
+  "en": "Byeolmungchi Studio"
+ },
+ "store": {
+  "ios": "https://apps.apple.com/app/id{ios}",
+  "android": "https://play.google.com/store/apps/details?id={android}"
+ },
+ "apps": [
+  {
+   "key": "dice-survivor",
+   "order": 1,
+   "ios": "6837166445",
+   "android": "com.habitmonster.dicesurvivor",
+   "name": {
+    "ko": "다이스 서바이버",
+    "en": "Dice Survivor",
+    "ja": "ダイスサバイバー",
+    "zh-TW": "骰子倖存者"
+   },
+   "tag": {
+    "ko": "주사위로 무기가 끝없이 진화하는 서바이벌",
+    "en": "Roll dice, evolve weapons, survive the horde",
+    "ja": "サイコロで武器が無限に進化するサバイバル",
+    "zh-TW": "擲骰子讓武器無限進化的生存遊戲",
+    "es": "Tira dados, evoluciona armas y sobrevive",
+    "pt": "Role dados, evolua armas e sobreviva",
+    "de": "Würfeln, Waffen entwickeln, überleben",
+    "fr": "Lance les dés, fais évoluer tes armes, survis",
+    "it": "Lancia i dadi, evolvi le armi, sopravvivi",
+    "id": "Lempar dadu, evolusi senjata, bertahan",
+    "th": "ทอยลูกเต๋า วิวัฒน์อาวุธ เอาตัวรอด",
+    "vi": "Tung xúc xắc, tiến hóa vũ khí, sinh tồn",
+    "tr": "Zar at, silahları evrimleştir, hayatta kal",
+    "ru": "Бросай кубики, развивай оружие, выживай",
+    "pl": "Rzucaj kośćmi, rozwijaj broń, przetrwaj",
+    "nl": "Gooi dobbelstenen, evolueer wapens, overleef"
+   },
+   "icon": "https://habitmonster-app.github.io/apps/icons/dice-survivor.png",
+   "new_until": null
+  },
+  {
+   "key": "seal-knights",
+   "order": 2,
+   "ios": "6832184914",
+   "android": "com.habitmonster.pixeladventure",
+   "name": {
+    "ko": "봉인 기사단",
+    "en": "Seal Knights",
+    "ja": "封印騎士団",
+    "zh-TW": "封印騎士團"
+   },
+   "tag": {
+    "ko": "옛날 PC 감성 도트 RPG",
+    "en": "Retro PC-style pixel RPG",
+    "ja": "昔のPC感あふれるドットRPG",
+    "zh-TW": "懷舊PC風像素RPG",
+    "es": "RPG pixel al estilo PC retro",
+    "pt": "RPG pixel no estilo PC retrô",
+    "de": "Pixel-RPG im Retro-PC-Stil",
+    "fr": "RPG pixel au style PC rétro",
+    "it": "GDR pixel in stile PC retrò",
+    "id": "RPG piksel bergaya PC jadul",
+    "th": "เกม RPG พิกเซลสไตล์พีซียุคเก่า",
+    "vi": "RPG pixel phong cách PC cổ điển",
+    "tr": "Eski PC tarzı piksel RPG",
+    "ru": "Пиксельная RPG в духе старых ПК",
+    "pl": "Pikselowe RPG w stylu retro PC",
+    "nl": "Pixel-RPG in retro pc-stijl"
+   },
+   "icon": "https://habitmonster-app.github.io/apps/icons/seal-knights.png",
+   "new_until": null
+  },
+  {
+   "key": "habit-monster",
+   "order": 3,
+   "ios": "6819178338",
+   "android": "com.byeolmungchi.habitmonster",
+   "name": {
+    "ko": "습관괴물",
+    "en": "Habit Monster",
+    "ja": "習慣モンスター",
+    "zh-TW": "習慣怪獸"
+   },
+   "tag": {
+    "ko": "체크할수록 괴물이 자라는 습관 다이어리",
+    "en": "Check habits, grow your monster",
+    "ja": "チェックするほどモンスターが育つ習慣日記",
+    "zh-TW": "打卡越多怪獸越長大的習慣日記",
+    "es": "Marca hábitos y haz crecer tu monstruo",
+    "pt": "Marque hábitos e faça seu monstro crescer",
+    "de": "Gewohnheiten abhaken, Monster wachsen lassen",
+    "fr": "Coche tes habitudes, fais grandir ton monstre",
+    "it": "Spunta le abitudini, fai crescere il mostro",
+    "id": "Centang kebiasaan, besarkan monstermu",
+    "th": "ติ๊กนิสัยดี ๆ ให้มอนสเตอร์โตขึ้น",
+    "vi": "Đánh dấu thói quen, nuôi quái vật lớn lên",
+    "tr": "Alışkanlıkları işaretle, canavarını büyüt",
+    "ru": "Отмечай привычки — растёт твой монстр",
+    "pl": "Odhaczaj nawyki, hoduj swojego potwora",
+    "nl": "Vink gewoontes af, laat je monster groeien"
+   },
+   "icon": "https://habitmonster-app.github.io/apps/icons/habit-monster.png",
+   "new_until": null
+  },
+  {
+   "key": "photo-butler",
+   "order": 4,
+   "ios": "6833048126",
+   "android": "com.habitmonster.photosok",
+   "name": {
+    "ko": "사진집사",
+    "en": "Photo Butler",
+    "ja": "Photo Butler",
+    "zh-TW": "Photo Butler"
+   },
+   "tag": {
+    "ko": "사진 용량 KB 줄이기·증명사진",
+    "en": "Shrink photos to any KB, ID photos",
+    "ja": "写真をKB単位で圧縮・証明写真",
+    "zh-TW": "照片壓縮到指定KB・證件照",
+    "es": "Reduce fotos a los KB que quieras, fotos carné",
+    "pt": "Reduza fotos para qualquer KB, fotos 3x4",
+    "de": "Fotos auf KB verkleinern, Passfotos",
+    "fr": "Réduis tes photos en Ko, photos d'identité",
+    "it": "Riduci le foto in KB, fototessere",
+    "id": "Kecilkan foto ke ukuran KB, pas foto",
+    "th": "ลดขนาดรูปเป็น KB รูปติดบัตร",
+    "vi": "Giảm dung lượng ảnh theo KB, ảnh thẻ",
+    "tr": "Fotoğrafları KB'ye küçült, vesikalık",
+    "ru": "Сжатие фото до нужных КБ, фото на документы",
+    "pl": "Zmniejszaj zdjęcia do KB, zdjęcia do dokumentów",
+    "nl": "Foto's verkleinen tot KB, pasfoto's"
+   },
+   "icon": "https://habitmonster-app.github.io/apps/icons/photo-butler.png",
+   "new_until": null
+  },
+  {
+   "key": "saheul",
+   "order": 5,
+   "ios": null,
+   "android": "kr.saheul.app",
+   "name": {
+    "ko": "사흘",
+    "en": "Saheul"
+   },
+   "tag": {
+    "ko": "친구 사진이 내 홈 화면 위젯에",
+    "en": "Friends' photos on your home screen widget",
+    "ja": "友だちの写真がホーム画面ウィジェットに",
+    "zh-TW": "朋友的照片出現在主畫面小工具",
+    "es": "Fotos de amigos en tu widget de inicio",
+    "pt": "Fotos dos amigos no widget da tela inicial",
+    "de": "Fotos von Freunden im Homescreen-Widget",
+    "fr": "Les photos d'amis sur ton widget d'accueil",
+    "it": "Le foto degli amici nel widget della home",
+    "id": "Foto teman di widget layar utamamu",
+    "th": "รูปเพื่อนบนวิดเจ็ตหน้าจอหลัก",
+    "vi": "Ảnh bạn bè trên tiện ích màn hình chính",
+    "tr": "Arkadaş fotoğrafları ana ekran widget'ında",
+    "ru": "Фото друзей в виджете на главном экране",
+    "pl": "Zdjęcia znajomych w widżecie ekranu głównego",
+    "nl": "Foto's van vrienden in je startscherm-widget"
+   },
+   "icon": "https://habitmonster-app.github.io/apps/icons/saheul.png",
+   "new_until": "2027-01-31"
+  },
+  {
+   "key": "carelog",
+   "order": 6,
+   "ios": "6850262215",
+   "android": null,
+   "name": {
+    "ko": "케어로그",
+    "en": "CareLog"
+   },
+   "tag": {
+    "ko": "1인샵 사장님 고객 차트",
+    "en": "Client charts for solo salon owners",
+    "ja": "ひとりサロンの顧客カルテ",
+    "zh-TW": "個人工作室的顧客病歷",
+    "es": "Fichas de clientes para salones de una persona",
+    "pt": "Fichas de clientes para salões individuais",
+    "de": "Kundenkartei für Ein-Personen-Salons",
+    "fr": "Fiches clients pour salons en solo",
+    "it": "Schede clienti per saloni individuali",
+    "id": "Catatan pelanggan untuk salon perorangan",
+    "th": "บันทึกลูกค้าสำหรับร้านเจ้าของคนเดียว",
+    "vi": "Hồ sơ khách cho tiệm một người",
+    "tr": "Tek kişilik salonlar için müşteri kartı",
+    "ru": "Карточки клиентов для салона одного мастера",
+    "pl": "Karty klientów dla jednoosobowych salonów",
+    "nl": "Klantkaarten voor eenmanssalons"
+   },
+   "icon": "https://habitmonster-app.github.io/apps/icons/carelog.png",
+   "new_until": "2027-01-31"
+  }
+ ]
+}
