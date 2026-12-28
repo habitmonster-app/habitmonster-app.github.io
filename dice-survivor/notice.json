@@ -58,7 +58,13 @@
       "title_vi": "🎉 Có gì mới ở 1.1.3",
       "body_vi": "Cảm ơn bạn đã cập nhật!\n\n- Ít quái bắn xa hơn, tầng 1-3 dễ hơn\n- Trùm mạnh dần từ tầng 4\n- Hồi sinh bằng quảng cáo đẩy lùi quái\n- Quạt lửa tiến hóa: bắn xa hơn\n- Bướm oán hồn tiến hóa: sát thương x1,5\n- Trang bị đồng đội: 30% cho nhân vật chính\n- Thương nhân ghé 3 lần mỗi ngày\n- Hiệu ứng đẹp hơn và sửa lỗi",
       "title_tr": "🎉 1.1.3 yenilikleri",
-      "body_tr": "Güncellediğin için teşekkürler!\n\n- Daha az uzak saldırgan, 1-3. katlar daha kolay\n- Boslar 4. kattan itibaren yavaşça güçlenir\n- Reklamla dirilmek canavarları iter\n- Evrimleşmiş Alev yelpazesi: daha uzun menzil\n- Evrimleşmiş Kin kelebeği: 1,5 kat hasar\n- Yoldaş ekipmanı: %30'u kahramana\n- Tüccar günde 3 kez gelir\n- Daha iyi efektler ve düzeltmeler"
+      "body_tr": "Güncellediğin için teşekkürler!\n\n- Daha az uzak saldırgan, 1-3. katlar daha kolay\n- Boslar 4. kattan itibaren yavaşça güçlenir\n- Reklamla dirilmek canavarları iter\n- Evrimleşmiş Alev yelpazesi: daha uzun menzil\n- Evrimleşmiş Kin kelebeği: 1,5 kat hasar\n- Yoldaş ekipmanı: %30'u kahramana\n- Tüccar günde 3 kez gelir\n- Daha iyi efektler ve düzeltmeler",
+      "title_ru": "🎉 Что нового в 1.1.3",
+      "body_ru": "Спасибо за обновление!\n\n- Меньше дальнобойных монстров, этажи башни 1-3 проще\n- Боссы постепенно сильнее с 4-го этажа\n- Воскрешение за рекламу отталкивает монстров и убирает снаряды\n- Развитый Огненный веер: больше дальность\n- Развитая Призрачная бабочка: урон ×1,5\n- 30% снаряжения союзников переходит герою\n- Странствующий торговец приходит 3 раза в день\n- Чётче эффекты умений и исправления ошибок",
+      "title_pl": "🎉 Co nowego w 1.1.3",
+      "body_pl": "Dzięki za aktualizację!\n\n- Mniej potworów dystansowych, łatwiejsze piętra wieży 1-3\n- Bossowie stopniowo silniejsi od 4. piętra\n- Wskrzeszenie z reklamy odpycha potwory i usuwa pociski\n- Ewoluowany Płomienny wachlarz: większy zasięg\n- Ewoluowany Upiorny motyl: obrażenia ×1,5\n- 30% ekwipunku towarzyszy trafia do bohatera\n- Wędrowny kupiec przychodzi 3 razy dziennie\n- Wyraźniejsze efekty umiejętności i poprawki błędów",
+      "title_nl": "🎉 Nieuw in 1.1.3",
+      "body_nl": "Bedankt voor het updaten!\n\n- Minder monsters op afstand, torenverdiepingen 1-3 makkelijker\n- Bazen worden vanaf verdieping 4 geleidelijk sterker\n- Herleven via advertentie duwt monsters weg en wist schoten\n- Geëvolueerde Vlammenwaaier: groter bereik\n- Geëvolueerde Geestvlinder: 1,5× schade\n- 30% van de uitrusting van metgezellen gaat naar je held\n- De rondtrekkende handelaar komt 3 keer per dag\n- Scherpere vaardigheidseffecten en bugfixes"
     },
     {
       "id": "update-1.1.0",
@@ -90,7 +96,16 @@
       "title_vi": "🎉 Có gì mới ở 1.1.0",
       "body_vi": "Cảm ơn bạn đã cập nhật!\n\n- Hỗ trợ 13 ngôn ngữ\n- Thử thách hôm nay: thử thách và bảng xếp hạng mới mỗi ngày\n- Mỗi trùm trong 16 trùm có kỹ năng riêng\n- 2 bản đồ mới\n- Tem điểm danh và nhiệm vụ tuần\n- Sao nhân vật, tủ cúp và phòng riêng\n- Chơi mượt hơn và nhiều bản sửa lỗi",
       "title_tr": "🎉 1.1.0 ile gelen yenilikler",
-      "body_tr": "Güncellediğin için teşekkürler!\n\n- Artık 13 dilde\n- Günlük Meydan Okuma: her gün yeni görev ve günlük sıralama\n- 16 bossun her birine özel yetenek\n- 2 yeni harita\n- Günlük damgalar ve haftalık görevler\n- Karakter yıldızları, kupa vitrini ve kendi odan\n- Daha akıcı oyun ve birçok düzeltme"
+      "body_tr": "Güncellediğin için teşekkürler!\n\n- Artık 13 dilde\n- Günlük Meydan Okuma: her gün yeni görev ve günlük sıralama\n- 16 bossun her birine özel yetenek\n- 2 yeni harita\n- Günlük damgalar ve haftalık görevler\n- Karakter yıldızları, kupa vitrini ve kendi odan\n- Daha akıcı oyun ve birçok düzeltme",
+      "title_ru": "🎉 Что нового в 1.1.0",
+      "body_ru": "Спасибо за обновление!\n\n- Теперь на 13 языках\n- Испытание дня: новое испытание и рейтинг каждый день\n- Уникальное умение у каждого из 16 боссов\n- 2 новые карты\n- Ежедневные отметки и еженедельные задания\n- Звёзды персонажей, витрина трофеев и своя комната\n- Игра плавнее и много исправлений",
+      "title_pl": "🎉 Co nowego w 1.1.0",
+      "body_pl": "Dzięki za aktualizację!\n\n- Teraz w 13 językach\n- Wyzwanie dnia: nowe wyzwanie i ranking każdego dnia\n- Unikalna umiejętność każdego z 16 bossów\n- 2 nowe mapy\n- Codzienne pieczątki i cotygodniowe misje\n- Gwiazdki postaci, gablota trofeów i własny pokój\n- Płynniejsza gra i wiele poprawek",
+      "title_nl": "🎉 Nieuw in 1.1.0",
+      "body_nl": "Bedankt voor het updaten!\n\n- Nu in 13 talen\n- Uitdaging van de dag: elke dag een nieuwe uitdaging en ranglijst\n- Een unieke vaardigheid voor elk van de 16 bazen\n- 2 nieuwe kaarten\n- Dagelijkse stempels en wekelijkse missies\n- Personagesterren, trofeeënkast en je eigen kamer\n- Soepeler spel en veel verbeteringen"
     }
-  ]
+  ],
+  "msg_ru": "Вышло новое обновление!\nИспытание дня, уникальные умения у всех 16 боссов, 2 новые карты, ежедневные отметки и еженедельные задания.",
+  "msg_pl": "Jest nowa aktualizacja!\nWyzwanie dnia, unikalne umiejętności wszystkich 16 bossów, 2 nowe mapy, codzienne pieczątki i cotygodniowe misje.",
+  "msg_nl": "Er is een nieuwe update!\nUitdaging van de dag, unieke vaardigheden voor alle 16 bazen, 2 nieuwe kaarten, dagelijkse stempels en wekelijkse missies."
 }
