@@ -1,0 +1,46 @@
+<p>안녕하세요, 별뭉치 스튜디오입니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal/cover.jpg" alt="칼데리온 개발 일지 대표 이미지" style="max-width:100%;height:auto;" /></div>
+<p>혼자 하는 중세 판타지 RPG <b>칼데리온</b>을 만들고 있습니다. 지금은 <b>구글 플레이 비공개 테스트 중</b>이고 정식 출시 전입니다. 12월 29일에는 새 기능을 넣는 대신, 최신 판을 처음부터 끝까지 다시 돌려 봤습니다. (지난 이야기는 <a href="https://blog.byeolmungchi.com/2026/12/1-ai-36-40-rpg.html">제작기 글</a>에 있습니다.)</p>
+<p>전사, 도적, 마법사 세 캐릭터를 컴퓨터의 자동 시험 프로그램으로 1장부터 40장 결말까지 보냈습니다. 그 과정에서 진행을 막는 큰 문제 세 가지를 찾아 고쳤습니다.</p>
+<h3>1. 3장 '안개등'을 받으면 게임이 멈췄습니다</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal/ch3.jpg" alt="3장 안개등 퀘스트를 받은 화면" style="max-width:100%;height:auto;" /></div>
+<p>3장에서 수색대장 게르트에게 '안개등' 퀘스트를 받는 순간 게임이 완전히 멈췄습니다. 세 직업 모두 같은 자리였습니다.</p>
+<p>원인은 전날 넣은 순간이동 기능이었습니다. 목적지를 알아보는 코드가 제작 창을 열고, 제작 창이 다시 목적지를 알아보면서 끝없이 돌았습니다. 편하게 하려고 넣은 기능이 3장을 막고 있었습니다.</p>
+<p>지금은 퀘스트가 바로 받아지고 게임도 계속 움직입니다.</p>
+<h3>2. 7장 하르트와의 결투가 끝나지 않았습니다</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal/ch7.jpg" alt="7장 근위대장 하르트와 자동 사냥으로 싸우는 화면" style="max-width:100%;height:auto;" /></div>
+<p>근위대장 하르트와 일대일로 겨루는 장면입니다. 자동 사냥을 켜면 캐릭터가 눈앞의 하르트를 두고, 닫힌 문 바깥의 근위병 쪽으로만 걸어갔습니다. 자동 사냥이 나보다 레벨이 4 이상 높은 보스를 피하도록 되어 있었기 때문입니다.</p>
+<p>이제는 나를 노리는 보스가 가까이 있으면 그 보스부터 상대합니다.</p>
+<h3>3. 1,000골드를 내고 엉뚱한 산길에 내렸습니다</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal/teleport.jpg" alt="1장 마을에서 25장 입구로 순간이동한 화면" style="max-width:100%;height:auto;" /></div>
+<p>먼 마을에서 할 일 칸의 순간이동을 쓰면 목적지가 아니라 중간 산길에 내렸습니다. 값은 그대로 1,000골드였습니다. 이제 한 번 가 본 장이라면 그 장의 입구에 바로 도착합니다.</p>
+<h3>작은 것도 20곳쯤 다듬었습니다</h3>
+<p>퀘스트 237개와 서브 퀘스트의 글도 읽으면서 어색한 곳을 고쳤습니다.</p>
+<p><b>설명 글에 사람 이름이 붙던 것.</b> 상황을 설명하는 글인데 대장장이가 말하는 것처럼 보였습니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal/narration.jpg" alt="설명 글에서 이름을 뺀 전후 비교" style="max-width:100%;height:auto;" /></div>
+<p><b>도감 축하 카드.</b> "등록!"이 두 줄로 끊기고 다른 알림을 덮었습니다. 한 줄로 펴고 알림 아래로 내렸습니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal/codex.jpg" alt="도감 카드 전후 비교" style="max-width:100%;height:auto;" /></div>
+<p><b>창 밖으로 튀어나오던 알림.</b> 메뉴를 열어 두면 업적 알림이 창 옆으로 삐져나왔습니다. 이제 저절로 나오는 소식은 창을 닫은 뒤에 보여 주고, 방금 누른 것에 대한 답은 창 안쪽에 띄웁니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal/toast.jpg" alt="알림 위치 전후 비교" style="max-width:100%;height:auto;width:700px;" /></div>
+<p><b>단순하게 나오던 높은 레벨 장비.</b> 며칠 전에 넣은 58~98레벨 장비 가운데 여럿이 새 그림 대신 옛 단순한 그림으로 보였습니다. 이 글에 넣을 화면을 찍다가 찾았습니다. 새 장비가 등급 표에 빠져 있던 것이 원인이었고, 지금 개발용 버전에서는 새 장비 105개가 모두 제 그림으로 나옵니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal/gear.jpg" alt="높은 레벨 장비 그림 전후 비교" style="max-width:100%;height:auto;" /></div>
+<p>이 밖에도 이런 것들을 고쳤습니다.</p>
+<ul><li>4장과 36장에서 말투가 달랐던 숲지기 위르의 대사</li><li>대사와 이름이 어긋나던 21장 이후 중간 보스 여섯</li><li>"레깅스 2"처럼 번호가 붙어 있던 장비 이름</li><li>40장을 끝냈는데 20장까지만 끝난 것처럼 나오던 안내</li></ul>
+<h3>40장까지의 결과</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal/areas.jpg" alt="21장부터 36장까지의 지역 화면" style="max-width:100%;height:auto;" /></div>
+<p style="text-align:center;"><small>21장부터 36장까지의 지역. 뒤쪽 장은 직접 보시라고 뺐습니다.</small></p>
+<p>세 직업 모두 40장 결말에 도착했고, 준비한 세 가지 결말도 모두 확인했습니다. 마지막까지 돌린 판에서 게임 오류는 나오지 않았습니다.</p>
+<p>다만 시험 프로그램이 제 힘으로 다 이긴 것은 아닙니다. 보스에게 여러 번 지면 체력을 채워 줬는데, 직업마다 26~32곳이었습니다. 뒤쪽 장에서는 장비도 따로 줬습니다. 그래서 이번 결과는 "진행이 막히지 않는다"는 확인이고, 난이도가 알맞다는 뜻은 아닙니다.</p>
+<h3>40장 중간 보스는 조금 낮췄습니다</h3>
+<p>40장 중간 보스는 마지막 보스보다 셌습니다. 체력이 가득해도 가장 센 공격 한 번에 쓰러졌습니다. 36~39장 보스의 가장 센 한 방은 체력의 67~91%였습니다.</p>
+<p>공격력을 47,000에서 35,000으로 낮춰 39장 중간 보스와 맞췄습니다. 레벨 99 도적으로 두 번 다시 시험했더니 가장 센 한 방이 체력의 88%와 98%였습니다. 여전히 아주 아프지만, 체력이 가득하면 한 번은 버팁니다.</p>
+<h3>어디까지 들어갔나요 (12월 29일 오후 4시 45분 기준)</h3>
+<p>12월 29일 오후 4시 2분에 새 앱을 구글 플레이 비공개 테스트에 올렸습니다. 테스터는 구글 검토가 끝나면 업데이트로 받을 수 있습니다.</p>
+<table style="border-collapse:collapse;width:100%;margin:16px 0;"><tr><th style="border:1px solid #ccc;padding:8px;">내용</th><th style="border:1px solid #ccc;padding:8px;">비공개 테스트 앱</th><th style="border:1px solid #ccc;padding:8px;">개발용 웹 버전</th></tr><tr><td style="border:1px solid #ccc;padding:8px;">3장 멈춤, 7장 결투, 순간이동</td><td style="border:1px solid #ccc;padding:8px;">들어감</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">알림, 대사, 이름 다듬기</td><td style="border:1px solid #ccc;padding:8px;">들어감</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">단추와 창의 크기 조절 (28일에 만듦)</td><td style="border:1px solid #ccc;padding:8px;">들어감</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">광고를 본 뒤 끊기던 문제 (28일에 고침)</td><td style="border:1px solid #ccc;padding:8px;">들어감</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">40장 중간 보스 공격력 낮추기</td><td style="border:1px solid #ccc;padding:8px;">다음 앱에 넣을 예정</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">58~98레벨 장비 그림</td><td style="border:1px solid #ccc;padding:8px;">다음 앱에 넣을 예정</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr></table>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal/ui_size.jpg" alt="단추와 정보 칸의 크기를 조절한 화면" style="max-width:100%;height:auto;" /></div>
+<p style="text-align:center;"><small>28일에 만든 크기 조절 기능</small></p>
+<p>이번 시험은 모두 컴퓨터에서 했습니다. 실제 폰에서는 아직 확인하지 못했습니다.</p>
+<p>테스터 중 3장 '안개등'에서 멈추셨던 분은 업데이트한 뒤 이어서 하시면 됩니다. 읽어 주셔서 감사합니다!</p>
+<!--studio-links-->
+<hr style="margin-top:32px;" />
+<p style="text-align:center;">🌐 <a href="https://byeolmungchi.com/" target="_blank" rel="noopener"><b>별뭉치 스튜디오 홈페이지</b></a> &nbsp;·&nbsp; 🎬 <a href="https://www.youtube.com/@habitmonster_app" target="_blank" rel="noopener">유튜브</a> &nbsp;·&nbsp; 🧵 <a href="https://www.threads.net/@habitmonster.app" target="_blank" rel="noopener">스레드</a></p>
