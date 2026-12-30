@@ -1,0 +1,52 @@
+<p>안녕하세요, 별뭉치 스튜디오입니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal2/cover.jpg" alt="칼데리온 개발 일지 대표 이미지" style="max-width:100%;height:auto;" /></div>
+<p>혼자 하는 중세 판타지 RPG <b>칼데리온</b>을 만들고 있습니다. 지금은 <b>구글 플레이 비공개 테스트 중</b>이고 정식 출시 전입니다. 어제는 1장부터 40장까지 다시 돌리며 막히는 곳을 고쳤습니다(<a href="https://blog.byeolmungchi.com/2026/12/3-1-40.html">어제 작업 글</a>). 그 뒤로 12월 30일 오후까지는 캐릭터를 꾸미고 키우는 재미를 다듬었습니다.</p>
+<h3>1. 강화한 장비가 단계마다 다른 빛을 냅니다</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal2/glow_levels.jpg" alt="강화 0에서 10까지의 빛 비교" style="max-width:100%;height:auto;" /></div>
+<p>장비를 +3까지 강화하면 옅은 하늘빛이 돌기 시작합니다. +5부터 파란빛이 짙어지고, +8은 보라, +9는 빨강, +10은 금빛입니다. 무기는 다른 부위보다 두 배 넘게 밝고, +7부터는 작은 불티도 날립니다.</p>
+<p>빛은 부위마다 따로 납니다. 아래 화면은 무기 +10, 방패 +7, 투구 +9, 망토 +8, 신발 +9로 맞춰 본 모습입니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal2/glow_per_part.jpg" alt="부위마다 다른 빛으로 사냥하는 화면" style="max-width:100%;height:auto;" /></div>
+<p>단계별 색은 전부터 있었는데, 이번에 부위별로 하나씩 살펴보니 빠진 곳이 있었습니다. 망토는 목 둘레만 희미하게 빛났고, 등에 메는 바구니는 몸에 아예 그려지지 않았습니다. 공격하거나 채집하는 동안에는 빛이 꺼지기도 했습니다. 이제 망토 전체와 화살통, 바구니가 모두 빛나고, 싸우는 중에도 꺼지지 않습니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal2/cape_quiver_glow.jpg" alt="망토, 화살통, 바구니의 빛을 고친 모습" style="max-width:100%;height:auto;" /></div>
+<p>강화하는 순간도 바꿨습니다. 망치질을 하고, 성공하면 빛이 퍼지고, 실패하면 장비가 흔들립니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal2/forge_effect.jpg" alt="강화할 때의 망치질, 성공, 실패 연출" style="max-width:100%;height:auto;" /></div>
+<h3>2. 이름만 다르던 머리와 수염을 모두 다르게</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal2/hair_beard_mask_bow.jpg" alt="머리, 수염, 가면, 활의 전후 비교" style="max-width:100%;height:auto;" /></div>
+<p>머리 모양 19가지 가운데 여럿이 사실 같은 그림이었습니다. 수염 다섯 가지는 전부 똑같았습니다. 이제 모두 다른 모양입니다. 캐릭터를 만들 때 고르는 칸에도 실제 모습이 그대로 보입니다.</p>
+<p>뒤쪽 장에서 얻는 가면 4개와 활 5개도 서로 비슷하거나 같아서 새로 만들었습니다.</p>
+<p>탈것 색도 손봤습니다. 멧돼지의 투구와 곰의 이마 판이 고른 색을 따라가지 않던 것을 고쳤습니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal2/mount_color.jpg" alt="전투 멧돼지와 갑옷 곰의 부위별 색 바꾸기" style="max-width:100%;height:auto;" /></div>
+<h3>3. 낚시에 할 이유가 생겼습니다</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal2/fish_cooking_treasure.jpg" alt="물고기 요리 목록과 낚시로 건진 보물 상자" style="max-width:100%;height:auto;" /></div>
+<p>지금까지 물고기는 잡아서 파는 것이 거의 전부였습니다. 이제 요리를 만들어 먹을 수 있습니다. 효과는 10분 동안 이어지고, 한 번에 하나만 듭니다.</p>
+<table style="border-collapse:collapse;width:100%;margin:16px 0;"><tr><th style="border:1px solid #ccc;padding:8px;">물고기</th><th style="border:1px solid #ccc;padding:8px;">요리 효과</th></tr><tr><td style="border:1px solid #ccc;padding:8px;">은붕어</td><td style="border:1px solid #ccc;padding:8px;">방어 +3%</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">얼룩송어</td><td style="border:1px solid #ccc;padding:8px;">이동 속도 +5%</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">강꼬치</td><td style="border:1px solid #ccc;padding:8px;">공격 +2%</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">늪메기</td><td style="border:1px solid #ccc;padding:8px;">최대 체력 +7%</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">얼음연어</td><td style="border:1px solid #ccc;padding:8px;">스킬 대기시간 -3%</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">황금잉어</td><td style="border:1px solid #ccc;padding:8px;">공격 +3%, 방어 +3%, 최대 체력 +5%</td></tr></table>
+<p>효과는 일부러 작게 잡았습니다. 요리를 안 먹으면 못 깨는 게임이 되는 것은 바라지 않았기 때문입니다.</p>
+<p>물고기를 낚을 때 12~18% 확률로 보물도 함께 올라옵니다. 골드와 장비 가루가 든 낡은 상자, 빨간 물약, 강화 주문서 중 하나입니다. 낚시에 익숙해질수록 확률이 올라갑니다.</p>
+<h3>4. 용병 장비가 세 칸에서 여섯 칸으로</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal2/merc_six_slots.jpg" alt="여섯 칸으로 늘어난 용병 장비 창" style="max-width:100%;height:auto;" /></div>
+<p>용병에게 무기, 갑옷, 투구만 입힐 수 있었습니다. 여기에 장갑, 바지, 장화를 더했습니다. 장비 창도 새로 만들어서 용병의 모습을 크게 보며 입힐 수 있고, 단추 하나로 가방에서 가장 좋은 장비를 입힐 수도 있습니다.</p>
+<p>용병이 튼튼해진 만큼 21~40장 보스도 조금 올렸습니다. 공격과 기술은 4%, 체력은 3%입니다. 이 숫자는 자동 전투를 550번쯤 돌려 보고 정했습니다.</p>
+<p>뒤로 갈수록 힘을 못 쓰던 용병 둘도 고쳤습니다. 오스릭과 하르트는 35장과 40장 보스를 상대로 한 자동 전투에서 거의 이기지 못했습니다. 60레벨부터 조금씩 강해지게 바꾼 뒤의 결과는 이렇습니다.</p>
+<table style="border-collapse:collapse;width:100%;margin:16px 0;"><tr><th style="border:1px solid #ccc;padding:8px;">용병</th><th style="border:1px solid #ccc;padding:8px;">고치기 전</th><th style="border:1px solid #ccc;padding:8px;">고친 뒤</th></tr><tr><td style="border:1px solid #ccc;padding:8px;">오스릭</td><td style="border:1px solid #ccc;padding:8px;">18번 중 0번 승리</td><td style="border:1px solid #ccc;padding:8px;">24번 중 9번 승리</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">하르트</td><td style="border:1px solid #ccc;padding:8px;">24번 중 1번 승리</td><td style="border:1px solid #ccc;padding:8px;">24번 중 10번 승리</td></tr></table>
+<p>쓰러진 용병을 되살리는 방법도 하나 늘었습니다. 전에는 마을에 가서 골드를 내야 했는데, 이제 부활권이 있으면 그 자리에서 되살릴 수 있습니다. 주인공이 쓰는 부활권과 같은 것이라, 쓰기 전에 몇 장 남는지 보여 주고 한 번 더 묻습니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal2/merc_revive.jpg" alt="부활권으로 용병을 되살리는 화면" style="max-width:100%;height:auto;" /></div>
+<h3>5. 기술은 차근차근 올려야 열립니다</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal2/skill_rule.jpg" alt="위 기술이 3레벨이 되어야 열리는 기술 창" style="max-width:100%;height:auto;width:420px;" /></div>
+<p>전에는 위쪽 기술을 조금만 배워도 아래 기술로 내려갈 수 있었습니다. 이제는 이어진 위 기술이 3레벨이 되어야 다음 기술이 열립니다. 두 기술에서 이어지는 자리라면 둘 다 3레벨이어야 합니다.</p>
+<p>한 갈래의 마지막 기술은 빠르면 25레벨에 배울 수 있었는데, 이제 35레벨부터입니다. 이미 배운 기술은 그대로 남습니다.</p>
+<p>규칙이 바뀌었으니 전사, 마법사, 도적을 자동 시험 프로그램으로 다시 1장부터 40장 끝까지 보냈습니다. 셋 다 도착했고 게임 오류는 없었습니다. 다만 보스에게 여러 번 지면 체력을 채워 줬고, 그런 곳이 전사 23곳, 마법사 28곳, 도적 14곳이었습니다. 난이도가 사람에게 알맞은지는 아직 모릅니다.</p>
+<h3>6. 17개 언어를 모두 40장까지</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-30/kal2/languages.jpg" alt="같은 장면을 네 언어로 띄운 화면" style="max-width:100%;height:auto;" /></div>
+<p>칼데리온은 17개 언어를 지원합니다. 이번에는 언어마다 한 번씩, 1장부터 40장 결말까지 자동으로 돌려 봤습니다. 이때는 장비와 체력을 도와줬습니다.</p>
+<p>번역문 자체보다 글을 이어 붙이는 곳에 문제가 많았습니다. 영어 화면에 "Talk to Talk to"처럼 같은 말이 두 번 나오거나, 같은 장의 제목이 두 가지로 나오는 식이었습니다. 찾은 것은 모두 고쳤습니다. 그 언어를 쓰는 분의 검수는 아직 받지 못했습니다.</p>
+<h3>그 밖에 고친 것</h3>
+<ul><li>몬스터 도감을 열 때 3초쯤 멈추던 것</li><li>4장 의뢰 '가시덫 수집가'에서 길 안내가 "길을 못 찾았어요"만 되풀이하던 것</li><li>29장에서 용암이 찬 우물에서 물고기가 낚이던 것</li><li>11레벨 캐릭터가 300골드로 98레벨 장비를 만들어 65,000골드에 팔 수 있던 것. 이제 내 레벨보다 3 높은 장비까지만 만들 수 있습니다.</li><li>강화했거나 전설 등급 이상인 장비를 실수로 파는 일. 이제 두 번 눌러야 팔립니다.</li><li>자동 사냥이 막힌 길 앞에서 가만히 서 있던 것</li></ul>
+<h3>지금 어디까지 들어갔나요 (12월 30일 오후 4시 35분 기준)</h3>
+<p>12월 30일 오후 4시쯤 새 앱을 구글 플레이 비공개 테스트에 올렸습니다. 테스터는 구글 검토가 끝나면 업데이트로 받을 수 있습니다.</p>
+<table style="border-collapse:collapse;width:100%;margin:16px 0;"><tr><th style="border:1px solid #ccc;padding:8px;">내용</th><th style="border:1px solid #ccc;padding:8px;">비공개 테스트 앱</th><th style="border:1px solid #ccc;padding:8px;">개발용 웹 버전</th></tr><tr><td style="border:1px solid #ccc;padding:8px;">강화 빛과 강화 연출</td><td style="border:1px solid #ccc;padding:8px;">들어감</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">머리, 수염, 가면, 활, 탈것 색</td><td style="border:1px solid #ccc;padding:8px;">들어감</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">물고기 요리와 보물</td><td style="border:1px solid #ccc;padding:8px;">들어감</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">용병 장비 여섯 칸과 새 장비 창</td><td style="border:1px solid #ccc;padding:8px;">들어감</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">기술 3레벨 규칙, 번역 고침</td><td style="border:1px solid #ccc;padding:8px;">들어감</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">부활권으로 용병 되살리기</td><td style="border:1px solid #ccc;padding:8px;">다음 앱에 넣을 예정</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">오스릭과 하르트 강화</td><td style="border:1px solid #ccc;padding:8px;">다음 앱에 넣을 예정</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr></table>
+<p>지난 글에서 "다음 앱에 넣을 예정"이라고 적었던 40장 중간 보스 조정과 58~98레벨 장비 그림도 앱에 들어갔습니다.</p>
+<p>이번 시험은 모두 컴퓨터에서 했습니다. 실제 폰에서는 아직 확인하지 못했습니다.</p>
+<p>읽어 주셔서 감사합니다!</p>
+<!--studio-links-->
+<hr style="margin-top:32px;" />
+<p style="text-align:center;">🌐 <a href="https://byeolmungchi.com/" target="_blank" rel="noopener"><b>별뭉치 스튜디오 홈페이지</b></a> &nbsp;·&nbsp; 🎬 <a href="https://www.youtube.com/@habitmonster_app" target="_blank" rel="noopener">유튜브</a> &nbsp;·&nbsp; 🧵 <a href="https://www.threads.net/@habitmonster.app" target="_blank" rel="noopener">스레드</a></p>
