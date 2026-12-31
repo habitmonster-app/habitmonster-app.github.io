@@ -1,0 +1,41 @@
+<p>안녕하세요, 별뭉치 스튜디오입니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-31/kal/cover.jpg" alt="칼데리온 개발 일지 대표 이미지" style="max-width:100%;height:auto;" /></div>
+<p>혼자 하는 중세 판타지 RPG <b>칼데리온</b>의 12월 31일 개발 소식입니다. 지금은 <b>구글 플레이 비공개 테스트 중</b>이고 정식 출시 전입니다. (지난 이야기는 <a href="https://blog.byeolmungchi.com/2026/12/blog-post_30.html">어제 글</a>에 있습니다.)</p>
+<p>이번에는 싸움에 집중했습니다. 때리고, 쏘고, 보스를 상대하는 순간을 다시 만들었습니다.</p>
+<h3>1. 맞는 순간, 맞은 쪽만 멈춥니다</h3>
+<p>예전에는 때릴 때마다 게임 전체가 살짝 느려졌습니다. 이제는 때린 쪽과 맞은 쪽만 아주 짧게 멈춥니다. 보통 공격은 0.05초, 센 공격은 0.12초, 큰 적을 쓰러뜨리는 마지막 한 방은 0.22초입니다. 짧은 차이지만 무기가 상대에게 닿는 느낌이 납니다.</p>
+<p>마법사의 탄은 쏘는 순간 지팡이 끝이 번쩍이고, 맞으면 불티가 튑니다. (이 글의 비교 그림에서 "지금"이라고 적힌 쪽은 모두 바꾸기 전 모습입니다.)</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-31/kal/mage_shot.jpg" alt="마법사 탄의 전후 비교" style="max-width:100%;height:auto;" /></div>
+<p>활 기술의 납작하던 화살은 입체 화살로 바꿨습니다. 빗나간 화살은 땅에 박히고, 맞은 화살은 몬스터 몸에 꽂힙니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-31/kal/arrow_skills.jpg" alt="활 기술의 전후 비교" style="max-width:100%;height:auto;" /></div>
+<h3>2. 도적은 단검을 양손에 듭니다</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-31/kal/dual_daggers.jpg" alt="단검 하나와 쌍단검 비교" style="max-width:100%;height:auto;" /></div>
+<p>단검을 들면 왼손에도 단검이 생기고, 왼손 베기와 두 손 엇베기를 섞어 씁니다. 대신 성격이 뚜렷해졌습니다. 공격은 1.2배로 오르고 방어는 0.8배로 내려갑니다. 활을 든 도적은 그대로입니다.</p>
+<h3>3. 보스와 정예 70마리의 기술 그림을 새로</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-31/kal/boss_skills.jpg" alt="보스 기술 네 가지의 전후 비교" style="max-width:100%;height:auto;" /></div>
+<p>검은 구슬처럼 보이던 사슬은 진짜 쇠사슬이 되었습니다. 용암 웅덩이와 불길, 얼음 가시도 새로 그렸고, 피해야 할 바닥 표시도 다시 그렸습니다. 바뀐 것은 그림뿐이고 피해량과 맞는 자리는 그대로입니다.</p>
+<h3>4. 매끈하던 몬스터 53마리를 다시 조각했습니다</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-31/kal/new_monsters.jpg" alt="슬라임과 버섯 몬스터의 전후 비교" style="max-width:100%;height:auto;" /></div>
+<p>보스와 정예 15마리, 일반 몬스터 38마리입니다. 장난감처럼 매끈하던 슬라임에는 이빨과 흘러내리는 결이 생겼고, 기사들은 갑옷 장식이 살아났습니다.</p>
+<h3>5. 캐릭터는 밤 야영지에서 만듭니다</h3>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-31/kal/camp_screen.jpg" alt="모닥불 앞에서 캐릭터를 만드는 화면" style="max-width:100%;height:auto;" /></div>
+<p>캐릭터 만들기 화면을 불탄 마을의 모닥불 앞으로 옮겼습니다. 단추와 창은 가죽과 놋쇠 느낌으로 바꿨습니다. 화면은 이제 가로가 기본이고, 세로가 편한 분은 설정에서 세로 모드를 켤 수 있습니다.</p>
+<h3>다음 앱에서 만날 것들</h3>
+<p>여기부터는 개발용 웹 버전에만 들어 있고, 테스트 앱에는 아직 없습니다.</p>
+<p><b>던전의 빛이 벽에 막히고 번집니다.</b> 횃불 빛이 벽 너머로 새지 않고, 벽에 부딪힌 빛은 그 색을 머금고 되돌아옵니다. 수정 옆은 보랏빛으로, 불 옆은 주황빛으로 물듭니다. 지금은 5~20장의 어두운 지역 22곳에 들어갑니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-31/kal/dungeon_light.jpg" alt="던전 빛의 전후 비교" style="max-width:100%;height:auto;" /></div>
+<p><b>보스가 휘청입니다.</b> 보스를 때리면 노란 막대가 줄고, 바닥나면 2초 동안 크게 휘청입니다. 이때 준비하던 기술이 끊기고 피해도 1.25배로 들어갑니다. 일반 몬스터는 센 공격에 날아가 벽이나 다른 몬스터에 부딪히면 넘어집니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-31/kal/boss_stagger.jpg" alt="휘청이는 보스와 부딪혀 넘어지는 몬스터" style="max-width:100%;height:auto;" /></div>
+<p><b>몬스터가 무리답게 싸웁니다.</b> 한 덩어리로 겹치던 몬스터가 주인공을 둘러싸고 차례로 때립니다. 큰 기술(필살기) 8개는 힘을 모았다가 터지고, 피해 숫자가 한꺼번에 뜹니다. 피해량은 그대로입니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-31/kal/group_and_ultimate.jpg" alt="무리 싸움과 필살기의 전후 비교" style="max-width:100%;height:auto;" /></div>
+<p><b>몬스터와 마을 사람에게 할 일이 생겼습니다.</b> 주술사는 뒤에서 동료를 치료하고, 점액은 죽을 때 둘로 갈라지고, 멀리서 쏘는 몬스터는 다가가면 물러납니다. 첫 마을에서는 사람들이 볼일을 보러 다니다가 만나면 서서 이야기합니다. 가방 같은 창을 열면 음악이 먹먹해졌다가, 닫으면 돌아옵니다.</p>
+<div style="text-align:center;margin:16px 0;"><img src="https://habitmonster-app.github.io/blog-images/2026-12-31/kal/healer_and_town.jpg" alt="치료하는 주술사와 마을 사람들" style="max-width:100%;height:auto;" /></div>
+<h3>지금 어디까지 들어갔나요 (12월 31일 오후 4시 15분 기준)</h3>
+<p>12월 31일 오전 6시에 올린 새 앱이 구글 검토를 마쳤습니다. 비공개 테스트 참여자는 지금 업데이트할 수 있습니다.</p>
+<table style="border-collapse:collapse;width:100%;margin:16px 0;"><tr><th style="border:1px solid #ccc;padding:8px;">내용</th><th style="border:1px solid #ccc;padding:8px;">비공개 테스트 앱</th><th style="border:1px solid #ccc;padding:8px;">개발용 웹 버전</th></tr><tr><td style="border:1px solid #ccc;padding:8px;">1~5번 (타격감, 쌍단검, 기술 그림, 새 조각, 야영지)</td><td style="border:1px solid #ccc;padding:8px;">들어감</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">던전의 새 빛, 보스 휘청임</td><td style="border:1px solid #ccc;padding:8px;">다음 앱에 넣을 예정</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr><tr><td style="border:1px solid #ccc;padding:8px;">무리 싸움, 몬스터 역할, 마을 사람, 음악, 필살기</td><td style="border:1px solid #ccc;padding:8px;">다음 앱에 넣을 예정</td><td style="border:1px solid #ccc;padding:8px;">들어감</td></tr></table>
+<p>최근 앱이 폰에서 느려졌던 문제도 원인을 찾아 고쳤고, 이번 앱에 함께 들어 있습니다. 컴퓨터로 잰 결과는 좋아졌습니다.</p>
+<p>다만 이번에 바꾼 것은 모두 컴퓨터에서만 시험했고, 실제 폰에서는 아직 확인하지 못했습니다. 다음 앱은 전사, 마법사, 도적으로 40장까지 자동 시험을 마친 뒤에 올릴 예정입니다.</p>
+<p>읽어 주셔서 감사합니다!</p>
+<!--studio-links-->
+<hr style="margin-top:32px;" />
+<p style="text-align:center;">🌐 <a href="https://byeolmungchi.com/" target="_blank" rel="noopener"><b>별뭉치 스튜디오 홈페이지</b></a> &nbsp;·&nbsp; 🎬 <a href="https://www.youtube.com/@habitmonster_app" target="_blank" rel="noopener">유튜브</a> &nbsp;·&nbsp; 🧵 <a href="https://www.threads.net/@habitmonster.app" target="_blank" rel="noopener">스레드</a></p>
